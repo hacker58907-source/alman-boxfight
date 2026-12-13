@@ -1,0 +1,6 @@
+# UEFN-Projektdateien, die lokal entstehen
+Intermediate/
+Saved/
+DerivedDataCache/
+*.uproject.user
+__pycache__/
