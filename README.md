@@ -13,7 +13,7 @@ Meme-Plakaten und Siegespräsentation.
 ## Inhalt
 
 - `docs/00-machbarkeit-und-architektur.md` – was in UEFN/Verse geprüft möglich ist, offene
-  Punkte, Architektur, Hinweis zu Markennamen
+  Punkte, Architektur, verbindliche Fähigkeitenliste
 - `docs/schritt-01-arena.md` – Klick-für-Klick-Anleitung für die Arena
 - `assets/plakate/` – 8 eigene Meme-Plakate (PNG, 1024 × 1024)
 - `assets/plakate_uebersicht.png` – Vorschau aller Plakate

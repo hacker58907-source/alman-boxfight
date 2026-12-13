@@ -60,20 +60,23 @@ Entfernung und Schild verändern die Werte, das wäre unzuverlässig.
 - **Jedes Event wird genau einmal abonniert** (beim Start des Geräts bzw. beim Betreten eines
   Spielers); Abos werden beim Verlassen beendet.
 
-## 4. Hinweis zur Veröffentlichung (bitte lesen)
+## 4. Fähigkeitsnamen (entschieden am 13.12.2026)
 
-Für veröffentlichte Inseln gelten die *Fortnite Island Developer Rules*. Markennamen Dritter
-(z. B. **„Deutsche Bahn“** und **„TÜV“**) solltest du nicht als Fähigkeitsnamen verwenden,
-weil das als Nutzung fremder Marken gewertet werden kann. Vorschlag, gleicher Witz ohne Marke:
+Für veröffentlichte Inseln gelten die *Fortnite Island Developer Rules*. Damit keine fremden
+Marken verwendet werden, heißen zwei Fähigkeiten anders als im ersten Entwurf. Die Sprüche
+bleiben gleich. Diese Tabelle ist ab jetzt die verbindliche Liste:
 
-| Bisher | Vorschlag |
-| --- | --- |
-| DEUTSCHE BAHN | **ZUGVERSPÄTUNG** („Achtung, Verspätung!“ bleibt) |
-| TÜV-KONTROLLE | **HAUPTUNTERSUCHUNG** („Papiere bitte!“ bleibt) |
+| Nr. | Name | Auslösung | Schaden (Ziel) | Cooldown | Spruch |
+| --- | --- | --- | --- | --- | --- |
+| 1 | STROMAUSFALL | Mammoth-Treffer | 55 | 35 s | „Sicherung raus!“ |
+| 2 | GERICHTSVOLLZIEHER | Mammoth-Treffer | 65 | 45 s | „Das Urteil ist gefallen!“ |
+| 3 | ALMAN-POWER | Mammoth-Treffer | 35 | 30 s | „Ich bin hier der Chef!“ |
+| 4 | **ZUGVERSPÄTUNG** (vorher „Deutsche Bahn“) | Fernbedienung | max. 70 | 55 s | „Achtung, Verspätung!“ |
+| 5 | BÖLLERALARM | Fernbedienung | max. 50 | 40 s | „Frohes Neues!“ |
+| 6 | **HAUPTUNTERSUCHUNG** (vorher „TÜV-Kontrolle“) | Fernbedienung | max. 30 | 45 s | „Papiere bitte!“ |
 
-Bis du entscheidest, verwende ich im Code neutrale interne Namen; die angezeigten Namen stehen
-an einer einzigen Stelle und sind schnell änderbar. Die Plakate in `assets/plakate/` sind
-eigene Motive ohne Logos oder Marken.
+Im Code stehen die angezeigten Namen an einer einzigen Stelle und sind schnell änderbar. Die
+Plakate in `assets/plakate/` sind eigene Motive ohne Logos oder Marken.
 
 ## 5. Architektur
 
